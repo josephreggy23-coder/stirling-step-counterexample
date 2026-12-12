@@ -2,3 +2,9 @@
 *.exe
 *.obj
 __pycache__/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
