@@ -8,6 +8,6 @@ One explicit polynomial showing that the recurrence steps do not preserve the le
 
 - Paper: [paper.pdf](paper.pdf)
 - Verify: `lake exe cache get && lake env lean StepCounterexample.lean`
-- Collection: [leanconjectures](https://github.com/josephreggy23-coder/leanconjectures)
+- Collection: [lean-conjecture-notes](https://github.com/josephreggy23-coder/lean-conjecture-notes)
 
 Not peer reviewed. Priority is not asserted; corrections are welcome through issues.
