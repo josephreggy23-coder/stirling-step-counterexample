@@ -6,6 +6,7 @@ noncomputable def p : ℝ[X] := 100*X^3 + 2*X^2 + 100*X
 noncomputable def step (n : ℕ) (c : ℝ[X]) : ℝ[X] :=
   let g := (1 + (n:ℝ[X])*X)*c + 2*X^2*derivative c
   ((n:ℝ[X])-1)*g + 2*X*derivative g
+/-- the image of p under the n = 4 step, in closed form -/
 theorem step_p : step 4 p = X*(11000*X^3 + 1044*X^2 + 4214*X + 500) := by
   have d (k : ℕ) : derivative (k : ℝ[X]) = 0 := derivative_natCast
   have d2 : derivative (2 : ℝ[X]) = 0 := by exact_mod_cast d 2
