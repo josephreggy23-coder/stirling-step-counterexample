@@ -2,7 +2,9 @@ import Mathlib
 /-! One step c ↦ (n-1+2D)[(1+nx)c+2x²c'], D = x d/dx, at n = 4 applied to
 p = x(100x²+2x+100). Coefficient rule: [x^k] = (n+2k-1)(p_k+(n+2k-2)p_{k-1}). -/
 open Polynomial
+/-- the counterexample polynomial x(100x² + 2x + 100) -/
 noncomputable def p : ℝ[X] := 100*X^3 + 2*X^2 + 100*X
+/-- the recurrence step c ↦ (n-1+2D)[(1+nx)c + 2x²c'], with D = x d/dx -/
 noncomputable def step (n : ℕ) (c : ℝ[X]) : ℝ[X] :=
   let g := (1 + (n:ℝ[X])*X)*c + 2*X^2*derivative c
   ((n:ℝ[X])-1)*g + 2*X*derivative g
