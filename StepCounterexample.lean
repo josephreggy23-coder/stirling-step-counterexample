@@ -28,7 +28,7 @@ theorem p_stable (z : ℂ) (h : 100*z^2 + 2*z + 100 = 0) : z.re < 0 := by
   rcases mul_eq_zero.mp this with h0 | h0
   · rw [h0] at hr; nlinarith [sq_nonneg z.re]
   · linarith
-/-- Routh-Hurwitz fails for the image: a2*a1 < a3*a0 -/
+/-- Routh-Hurwitz fails for the cubic factor a3x³ + a2x² + a1x + a0 of the image: a2*a1 < a3*a0 -/
 theorem routh_fails : (1044:ℤ)*4214 < 11000*500 := by norm_num
 #print axioms step_p
 #print axioms p_stable
